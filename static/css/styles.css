@@ -1,0 +1,5 @@
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+#dropZone{cursor:pointer}
+#dropZone.dragover{outline:3px dashed rgba(255,255,255,0.25)}
+#fileName{color:#ddd}
+.card{border:0}
